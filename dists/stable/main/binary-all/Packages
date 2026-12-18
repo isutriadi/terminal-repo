@@ -1,0 +1,138 @@
+Package: bash-completion
+Architecture: all
+Installed-Size: 2764
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2.19.0
+Homepage: https://github.com/scop/bash-completion
+Depends: bash
+Description: Programmable completion for the bash shell
+Filename: dists/stable/main/binary-all/bash-completion_2.19.0_all.deb
+Size: 196944
+MD5Sum: fe7169a421be1b3fd8005c072ea557c5
+SHA1: 11d66dfbf7443636a531edd2597b9c73dd6296a3
+SHA256: a5ea91efa9e4757d5069d3d7e640843d9868fe23962a3b41a2b644d17cdd5937
+SHA512: e39dd63b683a8164aeca94df9a71a1254359f757caa86b5fcddc97df8801f419ff3693ee4a022e08dd77fa467dd01de9c4ee35b121ba7a3e507ee887691d041a
+
+Package: ca-certificates
+Architecture: all
+Installed-Size: 232
+Maintainer: @termux
+Version: 1:2026.12.03
+Homepage: https://curl.se/docs/caextract.html
+Description: Common CA certificates
+Filename: dists/stable/main/binary-all/ca-certificates_1.2026.12.03_all.deb
+Size: 103896
+MD5Sum: b4bc490344922c5ea1a179e2e1d74563
+SHA1: 7d40e124db841629693eecb5555d44320e08db65
+SHA256: d8eabc0429c54f9a7facc8b4be3a313f181dad7b4d6d41ab5e5221582fe7f868
+SHA512: 784e0cea1df4d40ac120c4ee034aa00c45c676038f526719e3d9996596db4e416643085986c6f94dfdd8fcea2f3fe89f667b143fed64ca799f8022e2f6a78664
+
+Package: proot-distro
+Architecture: all
+Installed-Size: 2256
+Maintainer: @termux
+Version: 5.11.0
+Homepage: https://github.com/termux/proot-distro
+Depends: proot (>= 5.1.107-71), python, python-pip
+Suggests: bash-completion, termux-api, zsh-completions
+Description: Termux official utility for managing proot'ed Linux distributions
+Filename: dists/stable/main/binary-all/proot-distro_5.11.0_all.deb
+Size: 369412
+MD5Sum: 9ac647e8e9553f3a38cc5dfbb0f991fe
+SHA1: 5b74e5e7b899eb27bf00f8522796e722c2b2b1c7
+SHA256: 25b17ccb9185b08b2ec3cd157ecf60a07dcc8001c497ae6acf10a4200fc4c51d
+SHA512: 683653daad7295a605edd1aa75985dcec3c6d227adc63436bbd2f16b0430af5d76ac4357de85ea93ebff9c79ad41782b4a27feba5a570ef66d86ae49cb3ffa2b
+
+Package: python-ensurepip-wheels
+Architecture: all
+Installed-Size: 1820
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 3.14.10-3
+Homepage: https://python.org/
+Depends: python (= 3.14.10-3)
+Breaks: python (<< 3.11.1-3)
+Replaces: python (<< 3.11.1-3)
+Description: Wheels for Python ensurepip
+Filename: dists/stable/main/binary-all/python-ensurepip-wheels_3.14.10-3_all.deb
+Size: 1741076
+MD5Sum: 79712a517d22de6bebf77b248343baaa
+SHA1: cec5e61d487ae7ba527a6444010ad38a2063bff5
+SHA256: 363e9b17817a3ce9c2f6818f167c6e50a12747eb9897e8e0b566bc7152a0cdc8
+SHA512: 1900d6752e065b8b6f7a2c206008a7ab07d1d5753ca1df84962056af9b0ec15dae7bdb2f3a273325fddefcc9bb0017752838c74baac68791138451b8b880bf3f
+
+Package: python-pip
+Architecture: all
+Installed-Size: 7776
+Maintainer: @termux
+Version: 26.3.1
+Homepage: https://pip.pypa.io/
+Breaks: python (<< 3.11.1-1)
+Depends: ca-certificates, python (>= 3.11.1-1)
+Recommends: clang, make, pkg-config
+Description: The PyPA recommended tool for installing Python packages
+Filename: dists/stable/main/binary-all/python-pip_26.3.1_all.deb
+Size: 1125960
+MD5Sum: 04a8e1dec1cfa8df4f1c2b12bafef201
+SHA1: db0737397e143b44a06a8739b43af90cffd2f6cd
+SHA256: a59e571e4dd0969c87c1d58c2821b41cae3c73c9477faf01d3b4d5a3f3d78f60
+SHA512: bde90b13427571ef6b8292c37f98ae87fcdc6bfe5acd56e56ad9ca676bc32b3f3ed45b359bb5cea60000422ef3fd347effcdb2e41060878cdd131d73812d47e7
+
+Package: resolv-conf
+Architecture: all
+Installed-Size: 48
+Maintainer: @termux
+Version: 1.3-1
+Homepage: https://man7.org/linux/man-pages/man5/resolv.conf.5.html
+Description: Resolver configuration file
+Filename: dists/stable/main/binary-all/resolv-conf_1.3-1_all.deb
+Size: 1032
+MD5Sum: 2b775fc45f1fe827588d5ba15d595dca
+SHA1: a76a46520ad7d918579c509e8321ae68a551104b
+SHA256: 85de322cc6ffe3b00cc355998b9b33bcba8df26e6789651db6d480260831d846
+SHA512: 5af2399c7fb07d0085ebcdc36e01f07461ca4bd8360f02c228deb517f4941b22825cf2e2daa076bf7ef2cc8750b6b5483ac440b989bc13bfb227558c65e4c2b3
+
+Package: termux-am
+Architecture: all
+Installed-Size: 620
+Maintainer: Michal Bednarski @michalbednarski
+Version: 0.8.1
+Homepage: https://github.com/termux/TermuxAm
+Conflicts: termux-tools (<< 0.51)
+Description: Android Oreo-compatible am command reimplementation
+Filename: dists/stable/main/binary-all/termux-am_0.8.1_all.deb
+Size: 575884
+MD5Sum: 12ea011110d631f859625adb2b488b1a
+SHA1: ecbe679bb3bfafdb87a3c698bc45fe495cd59cda
+SHA256: ad09b3d1429c82425c41c9e268a1e86f7c0af71430235010e2515a5ee8267a23
+SHA512: 4391845e8d558728abff91e3e5af69740da9f592c41c206b6350e461566615dddb709507fdd05dd319481b5dd7a5df147f1a816cf1ac32bccf22e02f4eb7cbbc
+
+Package: termux-keyring
+Architecture: all
+Installed-Size: 208
+Maintainer: @termux
+Version: 3.15-1
+Homepage: https://github.com/termux
+Essential: yes
+Description: GPG public keys for the official Termux repositories
+Filename: dists/stable/main/binary-all/termux-keyring_3.15-1_all.deb
+Size: 48872
+MD5Sum: 4ed32b2887d1dd0fc2c496ff34b84e48
+SHA1: cba314fb5a92d84f3571afc6a4548a9842971b45
+SHA256: 9644c5823dbd024197ec174a947bd26f17cb4127a2f416e53e810157cc9f7ea2
+SHA512: cb9c359b2ca0a1353e090e8514c2a4e86ac8a2ffb4186f3adb8fe018dbf6c464a63b56073aa55fae16800db88b4cd40e7243f77f686db795addcce1b4c146716
+
+Package: termux-licenses
+Architecture: all
+Installed-Size: 372
+Maintainer: @termux
+Version: 2.2
+Homepage: https://termux.dev
+Essential: yes
+Description: Contains LICENSE files for common licenses
+Filename: dists/stable/main/binary-all/termux-licenses_2.2_all.deb
+Size: 52284
+MD5Sum: 17fbb23248241c339926e4ec09e1fcc4
+SHA1: 8ef08075f787cfb45a164f54f6929886d1ae93c5
+SHA256: 60a6777d9c78b3978b9698e5898e994bcf5a954f03f0b56f1510880ece2b2db2
+SHA512: 837ea08d42c0ae08f05c037aa71c10e7cf1dec33555a80ee0b7510c6800f600ca8d5aa5feba217bd9fc58d2a491e3b8cfcd9d887462d025e4cb6ac6811810631
+

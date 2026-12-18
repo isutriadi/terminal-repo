@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pkgrepo.sutriadi.com – Repositori paket Jago Terminal</title>
+<meta name="description" content="Repositori apt untuk aplikasi Android Jago Terminal (com.sutriadi.terminal).">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafafa; --fg: #1d1f21; --muted: #5f6368; --card: #ffffff; --line: #dcdfe3; --accent: #0b6bcb; --code: #f1f3f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14161a; --fg: #e8eaed; --muted: #a0a5ad; --card: #1c1f24; --line: #2c3037; --accent: #6db3ff; --code: #23272d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 .25rem; overflow-wrap: anywhere; }
+  .sub { color: var(--muted); margin: 0 0 1.75rem; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1rem 1.25rem; margin: 0 0 1rem; }
+  h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+  p { margin: .4rem 0; }
+  pre, code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9rem; }
+  pre { background: var(--code); border-radius: 8px; padding: .75rem 1rem; overflow-x: auto; margin: .5rem 0; }
+  code { background: var(--code); padding: .1rem .3rem; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  a { color: var(--accent); }
+  .status { display: inline-block; padding: .1rem .6rem; border-radius: 999px; border: 1px solid var(--line); font-size: .85rem; color: var(--muted); }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>pkgrepo.sutriadi.com</h1>
+  <p class="sub">Repositori paket (apt) untuk aplikasi Android <strong>Jago Terminal</strong>, <code>com.sutriadi.terminal</code>.</p>
+
+  <section>
+    <h2>Status</h2>
+    <p><span class="status">Aktif</span></p>
+    <p>Repositori sudah berisi paket dan ditandatangani.</p>
+  </section>
+
+  <section>
+    <h2>Pemakaian</h2>
+    <p>Aplikasi dengan bootstrap yang menunjuk ke repositori ini memakai entri berikut. Pengguna tidak perlu menambahkannya sendiri.</p>
+    <pre><code>deb https://pkgrepo.sutriadi.com stable main</code></pre>
+    <p>Distribusi <code>stable</code>, komponen <code>main</code>, arsitektur <code>aarch64</code>.</p>
+  </section>
+
+  <section>
+    <h2>Kunci penandatangan</h2>
+    <p>Kunci publik: <a href="sutriadi-repo.asc">sutriadi-repo.asc</a></p>
+    <p>Sidik jari:</p>
+    <pre><code>C4C5 7C19 7453 B960 4CB1  32CB 56FD 9FE8 467B 11A7</code></pre>
+  </section>
+
+  <section>
+    <h2>Perlu diketahui</h2>
+    <p>Paket di sini dibangun khusus untuk folder data <code>/data/data/com.sutriadi.terminal</code>. Paket ini tidak akan berjalan di Termux resmi (<code>com.termux</code>), begitu juga sebaliknya. Jangan menambahkan alamat ini ke aplikasi lain.</p>
+    <p>Repositori ini bukan bagian dari proyek Termux dan tidak berafiliasi dengannya.</p>
+  </section>
+
+  <footer>
+    Sumber halaman ini: <a href="https://github.com/isutriadi/terminal-repo">github.com/isutriadi/terminal-repo</a>
+  </footer>
+</main>
+</body>
+</html>
